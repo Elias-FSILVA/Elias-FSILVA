@@ -42,6 +42,7 @@ Comecei pelo hardware, por volta dos 15 anos, por influência do meu pai e do me
 
 <div align="center">
 
+![TypeScript](https://img.shields.io/badge/TypeScript-0D0B0A?style=for-the-badge&logo=typescript&logoColor=3178C6)
 ![React](https://img.shields.io/badge/React-0D0B0A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-0D0B0A?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Three.js](https://img.shields.io/badge/Three.js-0D0B0A?style=for-the-badge&logo=threedotjs&logoColor=white)
@@ -61,8 +62,8 @@ Comecei pelo hardware, por volta dos 15 anos, por influência do meu pai e do me
 
 <div align="center">
 
-<img src="./profile/stats.svg" height="190" alt="Estatísticas do GitHub">
-<img src="./profile/top-langs.svg" height="190" alt="Linguagens mais usadas">
+<img src="./profile/stats.svg" alt="Estatísticas do GitHub">
+<img src="./profile/top-langs.svg" alt="Linguagens mais usadas">
 
 <br><br>
 

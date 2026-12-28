@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="Elias Felipe. Construindo o que ainda não existe.">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0D0B0A"/><stop offset="1" stop-color="#1C120B"/></linearGradient>
+<radialGradient id="glow" cx="50%" cy="100%" r="60%"><stop offset="0" stop-color="#F08A24" stop-opacity=".5"/><stop offset=".5" stop-color="#B4531A" stop-opacity=".16"/><stop offset="1" stop-color="#B4531A" stop-opacity="0"/></radialGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBE3B0"/><stop offset=".55" stop-color="#D9A441"/><stop offset="1" stop-color="#C46A1E"/></linearGradient>
+<clipPath id="c"><rect width="1200" height="320" rx="14"/></clipPath>
+</defs>
+<style>
+text{font-family:Georgia,'Times New Roman',serif;text-anchor:middle}
+.e{opacity:0;animation:up linear infinite}
+.g{animation:p 6s ease-in-out infinite}
+@keyframes up{0%{transform:translate(0,0);opacity:0}12%{opacity:.9}70%{opacity:.4}100%{transform:translate(28px,-300px);opacity:0}}
+@keyframes p{50%{opacity:.65}}
+@media (prefers-reduced-motion:reduce){.e,.g{animation:none}}
+</style>
+<g clip-path="url(#c)">
+<rect width="1200" height="320" fill="url(#bg)"/>
+<rect class="g" width="1200" height="320" fill="url(#glow)"/>
+<circle class="e" cx="683" cy="330" r="1.6" fill="#D9A441" style="animation-duration:7.4s;animation-delay:-0.5s"/>
+<circle class="e" cx="212" cy="330" r="2" fill="#F08A24" style="animation-duration:8.5s;animation-delay:-10.0s"/>
+<circle class="e" cx="96" cy="330" r="1.2" fill="#F08A24" style="animation-duration:7.6s;animation-delay:-0.8s"/>
+<circle class="e" cx="1148" cy="330" r="2.6" fill="#F08A24" style="animation-duration:5.4s;animation-delay:-6.2s"/>
+<circle class="e" cx="146" cy="330" r="2.6" fill="#D9A441" style="animation-duration:5.3s;animation-delay:-2.4s"/>
+<circle class="e" cx="292" cy="330" r="2" fill="#D9A441" style="animation-duration:7.5s;animation-delay:-5.9s"/>
+<circle class="e" cx="651" cy="330" r="1.6" fill="#F08A24" style="animation-duration:5.6s;animation-delay:-6.3s"/>
+<circle class="e" cx="782" cy="330" r="1.2" fill="#F08A24" style="animation-duration:8.3s;animation-delay:-0.7s"/>
+<circle class="e" cx="441" cy="330" r="2.6" fill="#FFB84D" style="animation-duration:9.1s;animation-delay:-4.7s"/>
+<circle class="e" cx="973" cy="330" r="2.6" fill="#F08A24" style="animation-duration:7.2s;animation-delay:-2.7s"/>
+<circle class="e" cx="519" cy="330" r="1.2" fill="#FFB84D" style="animation-duration:8.4s;animation-delay:-5.8s"/>
+<circle class="e" cx="939" cy="330" r="2" fill="#D9A441" style="animation-duration:8.7s;animation-delay:-0.8s"/>
+<circle class="e" cx="876" cy="330" r="1.6" fill="#FFB84D" style="animation-duration:9.5s;animation-delay:-1.7s"/>
+<circle class="e" cx="883" cy="330" r="1.2" fill="#D9A441" style="animation-duration:10.8s;animation-delay:-0.9s"/>
+<circle class="e" cx="662" cy="330" r="2" fill="#D9A441" style="animation-duration:9.2s;animation-delay:-6.5s"/>
+<circle class="e" cx="954" cy="330" r="1.2" fill="#FFB84D" style="animation-duration:10.0s;animation-delay:-10.4s"/>
+<circle class="e" cx="153" cy="330" r="1.2" fill="#D9A441" style="animation-duration:9.4s;animation-delay:-3.4s"/>
+<circle class="e" cx="932" cy="330" r="2" fill="#FFB84D" style="animation-duration:9.3s;animation-delay:-9.8s"/>
+<circle class="e" cx="66" cy="330" r="2.6" fill="#FFB84D" style="animation-duration:7.1s;animation-delay:-6.7s"/>
+<circle class="e" cx="140" cy="330" r="1.6" fill="#F08A24" style="animation-duration:9.6s;animation-delay:-1.4s"/>
+<circle class="e" cx="834" cy="330" r="2.6" fill="#F08A24" style="animation-duration:10.5s;animation-delay:-5.5s"/>
+<circle class="e" cx="939" cy="330" r="2.6" fill="#FFB84D" style="animation-duration:8.3s;animation-delay:-9.7s"/>
+<circle class="e" cx="1146" cy="330" r="2" fill="#D9A441" style="animation-duration:9.2s;animation-delay:-10.9s"/>
+<circle class="e" cx="799" cy="330" r="1.6" fill="#F08A24" style="animation-duration:5.9s;animation-delay:-1.9s"/>
+<circle class="e" cx="497" cy="330" r="1.2" fill="#FFB84D" style="animation-duration:7.9s;animation-delay:-6.5s"/>
+<circle class="e" cx="597" cy="330" r="1.2" fill="#D9A441" style="animation-duration:5.9s;animation-delay:-5.9s"/>
+<circle class="e" cx="1179" cy="330" r="2" fill="#D9A441" style="animation-duration:10.7s;animation-delay:-7.6s"/>
+<circle class="e" cx="130" cy="330" r="2.6" fill="#D9A441" style="animation-duration:10.4s;animation-delay:-8.6s"/>
+<circle class="e" cx="1165" cy="330" r="2.6" fill="#FFB84D" style="animation-duration:7.4s;animation-delay:-4.3s"/>
+<circle class="e" cx="840" cy="330" r="1.2" fill="#FFB84D" style="animation-duration:6.1s;animation-delay:-10.8s"/>
+<circle class="e" cx="352" cy="330" r="1.2" fill="#F08A24" style="animation-duration:7.0s;animation-delay:-0.6s"/>
+<circle class="e" cx="1180" cy="330" r="1.6" fill="#D9A441" style="animation-duration:8.2s;animation-delay:-10.4s"/>
+<circle class="e" cx="72" cy="330" r="1.2" fill="#F08A24" style="animation-duration:10.2s;animation-delay:-6.8s"/>
+<circle class="e" cx="536" cy="330" r="2" fill="#F08A24" style="animation-duration:8.6s;animation-delay:-5.2s"/>
+<text x="608" y="160" font-size="92" letter-spacing="16" fill="url(#gold)">ELIAS FELIPE</text>
+<path d="M470 194H730" stroke="#D9A441" stroke-opacity=".6"/>
+<text x="600" y="240" font-size="30" font-style="italic" fill="#E8DCC8">Construindo o que ainda não existe.</text>
+</g></svg>

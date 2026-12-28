@@ -1,0 +1,61 @@
+name: Atualizar estatísticas do perfil
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 6 * * *" # todo dia, por volta de 03:17 no horário de Brasília
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: estatisticas
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+
+      # Para contar também os repositórios privados, crie o secret STATS_TOKEN
+      # (token pessoal com os escopos repo e read:user). Sem ele, conta só os públicos.
+      - name: Card de estatísticas
+        uses: stats-organization/github-readme-stats-action@v2
+        continue-on-error: true
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&hide_rank=true&bg_color=0D0B0A&title_color=F08A24&text_color=E8DCC8&icon_color=D9A441&hide_border=true&locale=pt-br
+          path: profile/stats.svg
+          token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: Card de linguagens
+        uses: stats-organization/github-readme-stats-action@v2
+        continue-on-error: true
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&bg_color=0D0B0A&title_color=F08A24&text_color=E8DCC8&hide_border=true&locale=pt-br
+          path: profile/top-langs.svg
+          token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: Cobrinha das contribuições
+        uses: Platane/snk/svg-only@v3
+        continue-on-error: true
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            profile/snake.svg?color_snake=#F08A24&color_dots=#2A211B,#5C3417,#944B18,#C46A1E,#FFB84D
+
+      - name: Salvar no repositório
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p profile
+          git add profile
+          git diff --cached --quiet && exit 0
+          git commit -m "Atualiza estatísticas do perfil"
+          git push

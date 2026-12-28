@@ -21,9 +21,9 @@ Comecei pelo hardware, por volta dos 15 anos, por influência do meu pai e do me
 
 ### 🔥
 
-*“E sucedeu que, indo eles andando e falando, eis que um carro de fogo,<br>com cavalos de fogo, os separou um do outro;<br>e Elias subiu ao céu num redemoinho.”*
+*“Assim, cada um de nós prestará contas de si mesmo a Deus. Portanto, deixemos de julgar uns aos outros. Em vez disso, façamos o propósito de não pôr pedra de tropeço ou obstáculo no caminho do irmão. Como alguém que está no Senhor Jesus, tenho plena convicção de que nenhum alimento é por si mesmo impuro, a não ser para quem assim o considere; para ele é impuro.”*
 
-**2 Reis 2:11** · <sub>ARC</sub>
+**[Romanos 14:12-14](https://www.bibliaon.com/versiculo/romanos_14_12-14/)**
 
 <br>
 </div>
